@@ -848,7 +848,7 @@ async function renderMatchTvPage(appEl: HTMLElement) {
       <div class="tv-page">
         <header class="tv-hub-head">
           <div>
-            <h1 class="tv-hub-title">ТВ</h1>
+            <h1 class="tv-hub-title">Ночной разбор</h1>
             <p class="tv-hub-sub">
               Три последних выпуска с разбором сыгранных туров, судейских решений и прогнозами. Нажмите на любой выпуск, чтобы открыть полный текст.
               ${sc.secondSlotMode !== "disabled" && doubleInfo.isDoubleRoundDay ? " Сегодня игровой день с 2 турами." : ""}
@@ -921,7 +921,7 @@ async function renderMatchTvPage(appEl: HTMLElement) {
         </section>
 
         <section>
-          <h2 class="tv-section-heading">Эксперты программы «ТВ»</h2>
+          <h2 class="tv-section-heading">Эксперты программы «Ночной разбор»</h2>
           <p class="small muted" style="margin:-4px 0 14px;max-width:74ch;line-height:1.5">
             В каждом выпуске участвуют Георгий Черданцев, Дмитрий Шнякин, Николай Писарев и Роман Широков, случайным выбором присоединяется Евгений Ловчев или Александр Бубнов, а спорные судейские эпизоды разбирает бывший арбитр ФИФА Сергей Лапочкин.
           </p>
